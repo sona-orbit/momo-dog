@@ -2,7 +2,7 @@
 
 Momo Dog is a calming iPhone app for winding down before sleep. Stroke a sleeping dog with your finger: the fur bends under your touch and springs back, its breathing slows, and it drifts into a deep sleep. No scores, tasks or feeding, and no account needed.
 
-[Website](https://sona-orbit.github.io/momo-dog/) · [How to use](https://sona-orbit.github.io/momo-dog/guide/) · [Privacy](https://sona-orbit.github.io/momo-dog/privacy/)
+[Website](https://sonaorbit.app/momo-dog/) · [How to use](https://sonaorbit.app/momo-dog/guide/) · [Privacy](https://sonaorbit.app/momo-dog/privacy/)
 
 ## Features
 
@@ -15,7 +15,7 @@ Momo Dog is a calming iPhone app for winding down before sleep. Stroke a sleepin
 
 ## About this repository
 
-- Source of the Momo Dog website, live at https://sona-orbit.github.io/momo-dog/
+- Source of the Momo Dog website, live at https://sonaorbit.app/momo-dog/
 - Home, guide and privacy pages in nine languages (English, 繁體中文, 简体中文, 日本語, 한국어, Español, Deutsch, Français, Português do Brasil).
 - Plain static HTML and CSS; this repository holds only the generated site.
 - Made by Sona Orbit. Issues and pull requests are closed; please use "Report a problem" in the app's settings.

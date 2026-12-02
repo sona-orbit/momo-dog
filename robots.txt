@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://sona-orbit.github.io/momo-dog/sitemap.xml
+Sitemap: https://sonaorbit.app/momo-dog/sitemap.xml
